@@ -1,0 +1,11 @@
+{
+    "display_name": "Heat & Consequences",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "RinAsteria",
+    "version": "1.0.0",
+    "homePage": "https://github.com/zhungliwife-del/st-heat-system"
+}
